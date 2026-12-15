@@ -974,6 +974,17 @@
 
         <!-- TouchDesigner Projects — click to open lightbox -->
 
+        <div class="project-item interactive visible" data-category="generative-visuals" onclick="openLightbox('chatgpt')">
+          <div class="project-video-thumb">
+            <video src="chatgpt_video.mp4" autoplay loop muted playsinline></video>
+          </div>
+          <div class="project-info">
+            <div class="project-name">Interactive Games for ChatGPT x Rolling Loud India Booth<span class="project-tag">Interactive Games</span></div>
+            <div class="project-desc">Wrapped up an incredible project: building 6 interactive games for the ChatGPT India booth at the Rolling Loud India Hip-Hop Festival.</div>
+          </div>
+          <span class="project-arrow">↗</span>
+        </div>
+
 <div class="project-item interactive visible" data-category="generative-visuals" onclick="openLightbox('priya')">
           <div class="project-video-thumb">
             <video src="portfolio.mp4" autoplay loop muted playsinline></video>
@@ -1159,6 +1170,12 @@
 
     /* ── Lightbox ── */
     const projects = {
+      chatgpt: {
+        title: 'Interactive Games for ChatGPT x Rolling Loud India Booth',
+        desc: 'Wrapped up an incredible project: building 6 interactive games for the ChatGPT India booth at the Rolling Loud India Hip-Hop Festival.',
+        tools: ['Physical Computing', 'Creative Tech', 'OpenAI'],
+        videoSrc: 'chatgpt_video.mp4'
+      },
       priya: {
         title: 'Priya Ragu Australia Tour Stage Visuals',
         desc: 'Priya Ragu is a Tamil-Swiss singer-songwriter, and I designed stage visuals for her Australia tour.',
